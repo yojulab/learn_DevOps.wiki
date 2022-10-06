@@ -1,7 +1,7 @@
 ## 이용하는 이유
 - 소스코드 관리 도구 : 이진화일 형식 제외
 - 로컬/원격저장소를 이용한 개발 속도 증가와 브랜치를 통한 **효율적인 협업**
-- ![Why use?](https://backlog.com/git-tutorial/kr/img/post/intro/capture_intro1_1_2.png)
+- <img src="https://backlog.com/git-tutorial/kr/img/post/intro/capture_intro1_1_2.png" width="100%">
 - refer site : https://backlog.com/git-tutorial/kr/intro/intro1_1.html
 
 ### 동작 순서
@@ -21,5 +21,9 @@
 - quickstart : https://docs.github.com/en/get-started/quickstart/hello-world
 - ![create repository](https://docs.github.com/assets/cb-106613/images/help/repository/hello-world-repo.png)
 
-## 사용 명령어(PC)
+## Git 명령어(PC)
 - Refer : https://git-scm.com/docs
+
+## 고급 기능
+### 브랜치(branch)
+- <img src="https://backlog.com/git-tutorial/kr/img/post/stepup/capture_stepup1_1_2.png" width="100%">
