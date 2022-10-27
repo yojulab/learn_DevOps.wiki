@@ -3,9 +3,11 @@
 - 로컬/원격저장소를 이용한 개발 속도 증가와 브랜치를 통한 **효율적인 협업**
 - <img src="https://backlog.com/git-tutorial/kr/img/post/intro/capture_intro1_1_2.png" width="100%">
 - refer site : https://backlog.com/git-tutorial/kr/intro/intro1_1.html
+- refer wiki : https://en.wikipedia.org/wiki/Git
 
 ### 동작 순서
-![How Does it Work?](https://www.codeproject.com/KB/applications/1165512/image1.png)
+- [Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c76cdfff-7db2-49b7-8732-ac4d06356b7c/Untitled.png)
+- ![How Does it Work?](https://www.codeproject.com/KB/applications/1165512/image1.png)
 
 ## 사용 준비
 ### PC 
