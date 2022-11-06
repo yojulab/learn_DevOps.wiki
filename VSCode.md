@@ -1,8 +1,8 @@
 - refer : https://code.visualstudio.com/docs
 - ![User Interface](https://code.visualstudio.com/assets/docs/getstarted/userinterface/hero.png)
-### Config
+### setup Config
 - [Java and Spring](https://code.visualstudio.com/docs/java/java-tutorial)
-
+- [Java Servlet with Tomcat and Maven](https://nyumbani-coder.hashnode.dev/how-to-create-java-servlet-with-tomcat-and-maven-in-vs-code)
 ### [Extension Marketplace](https://code.visualstudio.com/docs/editor/extension-marketplace)
 - [Auto-Format Code](https://www.alphr.com/auto-format-vs-code/)
 
