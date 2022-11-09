@@ -5,10 +5,15 @@
 - [Java Servlet with Tomcat and Maven](https://nyumbani-coder.hashnode.dev/how-to-create-java-servlet-with-tomcat-and-maven-in-vs-code)
 ### [Extension Marketplace](https://code.visualstudio.com/docs/editor/extension-marketplace)
 - [Auto-Format Code](https://www.alphr.com/auto-format-vs-code/)
-
+- [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+  - VScode UI Setting : Menu > Code > Preference > Settings
+    - search 'format' > Check Editor:Format On Save
+    - search 'default format' > Select 'Prettier-Code Formatter' on Editor:Default Formatter.
+[Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
 #### ERD (vuerd)
 - Menu > Extensions:MarketPlace > Search ‘ERD Editor’
 - refer : https://github.com/vuerd/vuerd-vscode#custom-editor-api
+
 
 #### HTML and CSS
 - Material icon theme: 아이콘을 예쁘게..
