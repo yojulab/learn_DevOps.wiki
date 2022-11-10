@@ -18,4 +18,3 @@ and-maven-in-vs-code)
 - [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) : 실시간 테스트
 #### JavaScript
 #### [Java and Spring](https://code.visualstudio.com/docs/java/java-tutorial)
-#### [Java Servlet with Tomcat and Maven](https://nyumbani-coder.hashnode.dev/how-to-create-java-servlet-with-tomcat-
