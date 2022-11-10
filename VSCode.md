@@ -2,7 +2,7 @@
 - ![User Interface](https://code.visualstudio.com/assets/docs/getstarted/userinterface/hero.png)
 and-maven-in-vs-code)
 ### [Extension Marketplace](https://code.visualstudio.com/docs/editor/extension-marketplace)
-- Tabnine AI Autocomplete
+- Tabnine AI Autocomplete : Code faster with AI code completions
 #### ERD (vuerd)
 - Menu > Extensions:MarketPlace > Search ‘ERD Editor’
 - refer : https://github.com/vuerd/vuerd-vscode#custom-editor-api
