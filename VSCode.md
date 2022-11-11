@@ -18,6 +18,12 @@ and-maven-in-vs-code)
 - HTML CSS Support: 클래스, ID 속성 완성
 - [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) : 실시간 테스트
 
-####### JavaScript
-#### [Java and Spring](https://code.visualstudio.com/docs/java/java-tutorial)
+#### [JavaScript and Nodejs](https://code.visualstudio.com/docs/nodejs/extensions)
+#### [Java and Spring](https://code.visualstudio.com/docs/java/extensions)
 - Java Dev Tools Pack - larva-zhang
+- Community Server ConnectorsPreview - Red Hat : [refer](https://velog.io/@morris_inc/VSCode-Community-Server-Connector)
+<hr>
+- Create Maven Project
+- maven-archetype-webapp
+- select packages
+- loading...  
