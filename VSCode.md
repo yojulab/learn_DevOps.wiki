@@ -19,11 +19,6 @@ and-maven-in-vs-code)
 - [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) : 실시간 테스트
 
 #### [JavaScript and Nodejs](https://code.visualstudio.com/docs/nodejs/extensions)
-#### [Java and Spring](https://code.visualstudio.com/docs/java/extensions)
-- Java Dev Tools Pack - larva-zhang
-- Community Server ConnectorsPreview - Red Hat : [refer](https://velog.io/@morris_inc/VSCode-Community-Server-Connector)
-<hr>
-- Create Maven Project
-- maven-archetype-webapp
-- select packages
-- loading...  
+#### [Spring Boot](https://code.visualstudio.com/docs/java/extensions)
+- [Download](https://maven.apache.org/download.cgi) and [Install](https://maven.apache.org/install.html) Maven
+- Spring Boot Extension Pack(Pivotal) in VSCode Extension
