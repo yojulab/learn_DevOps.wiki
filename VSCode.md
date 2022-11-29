@@ -4,8 +4,8 @@ and-maven-in-vs-code)
 ### [Extension Marketplace](https://code.visualstudio.com/docs/editor/extension-marketplace)
 - Tabnine AI Autocomplete : Code faster with AI code completions
 #### ERD (vuerd)
-- Menu > Extensions:MarketPlace > Search ‘ERD Editor’
 - refer : https://github.com/vuerd/vuerd-vscode#custom-editor-api
+- ERD Editor in VScode Extensions
 #### HTML and CSS
 - boilerplate : 기초 코드
 - Material icon theme: 아이콘을 예쁘게..
