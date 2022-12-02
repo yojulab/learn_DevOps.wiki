@@ -1,1 +1,0 @@
-- refer : https://velog.io/@hanif/AWS-EC2-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0
