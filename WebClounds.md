@@ -1,7 +1,29 @@
 ## AWS
 - [EC2 생성하기](https://velog.io/@hanif/AWS-EC2-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0)
 ## goormIDE
+- https://ide.goorm.io/
+### Apply spring-boot on html Container
+```
+$ sudo apt-get update
+$ sudo apt install -y ca-certificates-java
+$ sudo apt-get install -y openjdk-17-jdk
+$ java -versioin
+openjdk version "17.0.5" ...
+$ cd ..
+$ bash
+wget https://dlcdn.apache.org/maven/maven-3/3.8.6/binaries/apache-maven-3.8.6-bin.tar.gz
+$ sudo tar xf ./apache-maven-3.8.6-bin.tar.gz -C /opt
+$ sudo ln -s /opt/apache-maven-3.8.6 /opt/maven
+$ export PATH=/opt/maven/bin:$PATH
+$ mvn --version
+Apache Maven 3.8.6 ...
+$ vi ~/.bashrc       # add PATH
+...
+export PATH=/opt/maven/bin:$PATH
+$ mvn spring-boot:run
+```
 - [update JDK](https://konkukcodekat.tistory.com/entry/%EA%B5%AC%EB%A5%B4%EB%AF%B8-JDK-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
+- [Maven 에러](https://shanepark.tistory.com/389)
 ## heroku
 - [offical deploying spring boot](https://devcenter.heroku.com/articles/deploying-spring-boot-apps-to-heroku)
 - **[with springboot](https://jgeun97.tistory.com/103)**
