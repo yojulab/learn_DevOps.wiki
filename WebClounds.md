@@ -18,9 +18,12 @@ $ export PATH=/opt/maven/bin:$PATH
 $ mvn --version
 Apache Maven 3.8.6 ...
 $ vi ~/.bashrc       # add PATH
-...
+...                # press 'i'
 export PATH=/opt/maven/bin:$PATH
+:wq!
+$ . ~/.bashrc 
 $ mvn spring-boot:run
+@ Chagne Container port 8080
 ```
 - [update JDK](https://konkukcodekat.tistory.com/entry/%EA%B5%AC%EB%A5%B4%EB%AF%B8-JDK-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
 - [Maven version 에러 해결](https://shanepark.tistory.com/389)
