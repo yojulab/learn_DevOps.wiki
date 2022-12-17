@@ -27,6 +27,16 @@ $ mvn spring-boot:run
 ```
 - [update JDK](https://konkukcodekat.tistory.com/entry/%EA%B5%AC%EB%A5%B4%EB%AF%B8-JDK-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
 - [Maven version 에러 해결](https://shanepark.tistory.com/389)
+
+### use MySQL
+- [refer with MySQL workbench](https://help.goorm.io/ko/goormide/18.faq/language-and-environment/mysql-workbench)
+```
+$ service mysql restart
+$ mysql -u root -p
+Enter password :          # just Enter
+mysql> GRANT ALL ON *.* TO '계정이름'@'%' IDENTIFIED BY '비밀번호';
+mysql> FLUSH PRIVILEGES;
+```
 ## heroku
 - [offical deploying spring boot](https://devcenter.heroku.com/articles/deploying-spring-boot-apps-to-heroku)
 - **[with springboot](https://jgeun97.tistory.com/103)**
