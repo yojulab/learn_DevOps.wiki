@@ -34,7 +34,7 @@ $ mvn spring-boot:run
 $ service mysql restart
 $ mysql -u root -p
 Enter password :          # just Enter
-mysql> GRANT ALL ON *.* TO '계정이름'@'%' IDENTIFIED BY '비밀번호';
+mysql> GRANT ALL ON *.* TO 'root'@'%' IDENTIFIED BY '비밀번호';
 mysql> FLUSH PRIVILEGES;
 ```
 ## heroku
