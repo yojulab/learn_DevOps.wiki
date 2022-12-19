@@ -18,7 +18,7 @@ $ export PATH=/opt/maven/bin:$PATH
 $ mvn --version
 Apache Maven 3.8.6 ...
 $ vi ~/.bashrc       # add PATH
-...                # press 'i'
+...                # press 'o'
 export PATH=/opt/maven/bin:$PATH
 :wq!
 $ . ~/.bashrc 
