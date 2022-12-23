@@ -37,6 +37,9 @@ Enter password :          # just Enter
 mysql> GRANT ALL ON *.* TO 'root'@'localhost' IDENTIFIED BY '비밀번호';
 or mysql> ALTER USER 'root'@'localhost' IDENTIFIED BY '비밀번호';
 mysql> FLUSH PRIVILEGES;
+mysql> exit;
+$ mysql -u root -p 
+Enter password :          # 다른 점은 패스워드 입력 해야 접속 가능.
 ```
 ## heroku
 - [offical deploying spring boot](https://devcenter.heroku.com/articles/deploying-spring-boot-apps-to-heroku)
