@@ -34,8 +34,11 @@ $ mvn spring-boot:run
 $ service mysql restart
 $ mysql -u root -p
 Enter password :          # just Enter
-mysql> GRANT ALL ON *.* TO 'root'@'localhost' IDENTIFIED BY '비밀번호';
-or mysql> ALTER USER 'root'@'localhost' IDENTIFIED BY '비밀번호';
+mysql> select user, host from mysql.user;
+...
+| root             | localhost |
+mysql> GRANT ALL ON *.* TO 'root'@'localhost';  // 권한 부여
+mysql> update mysql.user set password=password('비밀번호') where user like 'root%'; // 비밀번호 변경
 mysql> FLUSH PRIVILEGES;
 mysql> exit;
 $ mysql -u root -p 
