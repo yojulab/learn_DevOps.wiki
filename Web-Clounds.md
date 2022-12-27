@@ -31,7 +31,7 @@ $ mvn spring-boot:run
 ### use MySQL
 - [refer with MySQL workbench](https://help.goorm.io/ko/goormide/18.faq/language-and-environment/mysql-workbench), [the other refer with MySQL workbench](https://velog.io/@yewon0804/%EA%B5%AC%EB%A6%84-IDE%EC%97%90%EC%84%9C-MySQL-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
 ```
-$ service mysql restart
+$ service mysql5.7 restart
 $ mysql -u root -p
 Enter password :          # just Enter
 mysql> select user, host from mysql.user;
@@ -39,7 +39,7 @@ mysql> select user, host from mysql.user;
 | root             | localhost |
 mysql> GRANT ALL ON *.* TO 'root'@'localhost';  // 권한 부여
 mysql> update mysql.user set password=password('비밀번호') where user = 'root'; // 비밀번호 변경
-mysql> UPDATE mysql.user SET authentication_string=PASSWORD('*khacademy!') WHERE user='root';
+mysql> UPDATE mysql.user SET authentication_string=PASSWORD('비밀번호') WHERE user='root';
 mysql> UPDATE mysql.user SET plugin="mysql_native_password" WHERE User='root';
 mysql> FLUSH PRIVILEGES;
 mysql> exit;
