@@ -38,7 +38,9 @@ mysql> select user, host from mysql.user;
 ...
 | root             | localhost |
 mysql> GRANT ALL ON *.* TO 'root'@'localhost';  // 권한 부여
-mysql> update mysql.user set password=password('비밀번호') where user like 'root%'; // 비밀번호 변경
+mysql> update mysql.user set password=password('비밀번호') where user = 'root'; // 비밀번호 변경
+mysql> UPDATE mysql.user SET authentication_string=PASSWORD('*khacademy!') WHERE user='root';
+mysql> UPDATE mysql.user SET plugin="mysql_native_password" WHERE User='root';
 mysql> FLUSH PRIVILEGES;
 mysql> exit;
 $ mysql -u root -p 
