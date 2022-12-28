@@ -38,8 +38,7 @@ mysql> select user, host from mysql.user;
 ...
 | root             | localhost |
 mysql> GRANT ALL ON *.* TO 'root'@'localhost';  // 권한 부여
-mysql> update mysql.user set password=password('비밀번호') where user = 'root'; // 비밀번호 변경
-mysql> UPDATE mysql.user SET authentication_string=PASSWORD('비밀번호') WHERE user='root';
+mysql> UPDATE mysql.user SET authentication_string=PASSWORD('비밀번호') WHERE user='root'; // 비밀번호 변경
 mysql> UPDATE mysql.user SET plugin="mysql_native_password" WHERE User='root';
 mysql> FLUSH PRIVILEGES;
 mysql> exit;
