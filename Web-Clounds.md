@@ -48,7 +48,7 @@ $ mysql -u root -p
 Enter password :          # 다른 점은 패스워드 입력 해야 접속 가능.
 ```
 #### 한글 환경 설정
-- upload .my.cnf in goormIDE folder(ex. /workspace/dumps)
+- upload [.my.cnf](https://github.com/yojulab/learn_tools/blob/main/Databases/Mysqls/my.cnf) in goormIDE folder(ex. /workspace/dumps)
 ```
 /workspace/dumps$ pwd
 /workspace/dumps
@@ -61,7 +61,7 @@ $ service mysql5.7 restart
 ```
 #### 한글 포함된 Tables 생성 및 확인
 - New Terminal 접속
-- upload ddl.sql, dml.sql in goormIDE folder(ex. /workspace/dumps)
+- upload [ddl.sql](https://github.com/yojulab/learn_tools/blob/main/Databases/ddl.sql), [dml.sql](https://github.com/yojulab/learn_tools/blob/main/Databases/dml.sql) in goormIDE folder(ex. /workspace/dumps)
 ```
 $ service mysql5.7 restart
 /workspace/dumps$ pwd
