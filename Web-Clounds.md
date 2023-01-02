@@ -30,7 +30,9 @@ $ mvn spring-boot:run
 
 ### use MySQL
 - [refer with MySQL workbench](https://help.goorm.io/ko/goormide/18.faq/language-and-environment/mysql-workbench), [the other refer with MySQL workbench](https://velog.io/@yewon0804/%EA%B5%AC%EB%A6%84-IDE%EC%97%90%EC%84%9C-MySQL-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
+
 ```
+- upload .my.cnf in goormIDE folder(ex. /workspace/dumps)
 $ service mysql5.7 restart
 $ mysql -u root -p
 Enter password :          # just Enter
