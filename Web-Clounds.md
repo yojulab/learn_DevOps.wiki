@@ -31,8 +31,8 @@ $ mvn spring-boot:run
 ### use MySQL
 - [refer with MySQL workbench](https://help.goorm.io/ko/goormide/18.faq/language-and-environment/mysql-workbench), [the other refer with MySQL workbench](https://velog.io/@yewon0804/%EA%B5%AC%EB%A6%84-IDE%EC%97%90%EC%84%9C-MySQL-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
 
+#### 접근 권한 및 PW 설정
 ```
-- upload .my.cnf in goormIDE folder(ex. /workspace/dumps)
 $ service mysql5.7 restart
 $ mysql -u root -p
 Enter password :          # just Enter
@@ -44,9 +44,43 @@ mysql> UPDATE mysql.user SET authentication_string=PASSWORD('비밀번호') WHER
 mysql> UPDATE mysql.user SET plugin="mysql_native_password" WHERE User='root';
 mysql> FLUSH PRIVILEGES;
 mysql> exit;
-$ mysql -u root -p 
+$ mysql -u root -p        
 Enter password :          # 다른 점은 패스워드 입력 해야 접속 가능.
 ```
+#### 한글 환경 설정
+- upload .my.cnf in goormIDE folder(ex. /workspace/dumps)
+```
+/workspace/dumps$ pwd
+/workspace/dumps
+$ cp .my.cnf ~/.my.cnf
+$ cd ~
+$ ls -al
+...
+.my.cnf
+$ service mysql5.7 restart
+```
+#### 한글 포함된 Tables 생성 및 확인
+- New Terminal 접속
+- upload ddl.sql, dml.sql in goormIDE folder(ex. /workspace/dumps)
+```
+$ service mysql5.7 restart
+/workspace/dumps$ pwd
+/workspace/dumps
+/workspace/dumps$ ls -al
+.my.cnf   ddl.sql    dml.sql  
+/workspace/dumps$ mysql -u root -p < ./ddl.sql
+password : 
+/workspace/dumps$ mysql -u root -p < ./dml.sql
+password : 
+$ mysql -u root -p
+Enter password :
+mysql> select * from toys_JavaWithDB.QUESTIONS_LIST ;
+...
+| Q5     | 해당 매장을 다음에도 재방문 하실 의향이 있으십니까?       | 5 |
+...
+mysql> exit;
+```
+
 ## heroku
 - [offical deploying spring boot](https://devcenter.heroku.com/articles/deploying-spring-boot-apps-to-heroku)
 - **[with springboot](https://jgeun97.tistory.com/103)**
