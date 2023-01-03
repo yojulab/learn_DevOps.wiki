@@ -28,12 +28,12 @@ $ mvn spring-boot:run
 - [update JDK](https://konkukcodekat.tistory.com/entry/%EA%B5%AC%EB%A5%B4%EB%AF%B8-JDK-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
 - [Maven version 에러 해결](https://shanepark.tistory.com/389)
 
-### use MySQL
+### use MySQL 5.7
 - [refer with MySQL workbench](https://help.goorm.io/ko/goormide/18.faq/language-and-environment/mysql-workbench), [the other refer with MySQL workbench](https://velog.io/@yewon0804/%EA%B5%AC%EB%A6%84-IDE%EC%97%90%EC%84%9C-MySQL-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
 
 #### 접근 권한 및 PW 설정
 ```
-$ service mysql5.7 restart
+$ service mysql restart
 $ mysql -u root -p
 Enter password :          # just Enter
 mysql> select user, host from mysql.user;
@@ -57,13 +57,13 @@ $ cd ~
 $ ls -al
 ...
 .my.cnf
-$ service mysql5.7 restart
+$ service mysql restart
 ```
 #### 한글 포함된 Tables 생성 및 확인
 - New Terminal 접속
 - upload [ddl.sql](https://github.com/yojulab/learn_tools/blob/main/Databases/ddl.sql), [dml.sql](https://github.com/yojulab/learn_tools/blob/main/Databases/dml.sql) in goormIDE folder(ex. /workspace/dumps)
 ```
-$ service mysql5.7 restart
+$ service mysql restart
 /workspace/dumps$ pwd
 /workspace/dumps
 /workspace/dumps$ ls -al
