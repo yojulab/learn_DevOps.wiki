@@ -24,7 +24,7 @@ export PATH=/opt/maven/bin:$PATH
 $ . ~/.bashrc 
 $ cd ./toy_springboots
 $ mvn spring-boot:run      # 폴더 안에 pom.xml 있는지 확인 필요
-@ Chagne Container port 8080
+@ Change Container port 8080
 ```
 - [update JDK](https://konkukcodekat.tistory.com/entry/%EA%B5%AC%EB%A5%B4%EB%AF%B8-JDK-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
 - [Maven version 에러 해결](https://shanepark.tistory.com/389)
