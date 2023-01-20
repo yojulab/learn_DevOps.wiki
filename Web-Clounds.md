@@ -51,6 +51,7 @@ Enter password :          # 다른 점은 패스워드 입력 해야 접속 가�
 #### 한글 환경 설정
 - upload [.my.cnf](https://github.com/yojulab/learn_tools/blob/main/Databases/Mysqls/.my.cnf) in goormIDE folder(ex. /workspace/dumps)
 ```
+/workspace$ mkdir dumps
 /workspace/dumps$ pwd
 /workspace/dumps
 $ cp .my.cnf ~/.my.cnf
