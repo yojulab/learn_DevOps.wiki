@@ -7,7 +7,7 @@
 $ sudo apt-get update
 $ sudo apt install -y ca-certificates-java
 $ sudo apt-get install -y openjdk-17-jdk
-$ java -versioin
+$ java -version
 openjdk version "17.0.5" ...
 $ cd ..
 $ bash
