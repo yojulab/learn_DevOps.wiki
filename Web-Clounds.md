@@ -22,7 +22,8 @@ $ vi ~/.bashrc       # add PATH
 export PATH=/opt/maven/bin:$PATH
 :wq!
 $ . ~/.bashrc 
-$ mvn spring-boot:run
+$ cd ./toy_springboots
+$ mvn spring-boot:run      # 폴더 안에 pom.xml 있는지 확인 필요
 @ Chagne Container port 8080
 ```
 - [update JDK](https://konkukcodekat.tistory.com/entry/%EA%B5%AC%EB%A5%B4%EB%AF%B8-JDK-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
