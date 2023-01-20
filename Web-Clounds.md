@@ -11,12 +11,12 @@ $ java -versioin
 openjdk version "17.0.5" ...
 $ cd ..
 $ bash
-wget https://dlcdn.apache.org/maven/maven-3/3.8.6/binaries/apache-maven-3.8.6-bin.tar.gz
-$ sudo tar xf ./apache-maven-3.8.6-bin.tar.gz -C /opt
-$ sudo ln -s /opt/apache-maven-3.8.6 /opt/maven
+wget https://dlcdn.apache.org/maven/maven-3/3.8.7/binaries/apache-maven-3.8.7-bin.tar.gz
+$ sudo tar xf ./apache-maven-3.8.7-bin.tar.gz -C /opt
+$ sudo ln -s /opt/apache-maven-3.8.7 /opt/maven
 $ export PATH=/opt/maven/bin:$PATH
 $ mvn --version
-Apache Maven 3.8.6 ...
+Apache Maven 3.8.7 ...
 $ vi ~/.bashrc       # add PATH
 ...                # press 'o'
 export PATH=/opt/maven/bin:$PATH
