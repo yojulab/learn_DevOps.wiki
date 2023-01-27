@@ -27,3 +27,5 @@ and-maven-in-vs-code)
 #### [Spring Boot](https://code.visualstudio.com/docs/java/extensions)
 - [Download](https://maven.apache.org/download.cgi) and [Install](https://maven.apache.org/install.html) Maven
 - Spring Boot Extension Pack(Pivotal) in VSCode Extension
+   + add Spring Boot Dashboard, Lombok
+- Setting On Menu : Java › Debug › Settings: Console - internalConsole
