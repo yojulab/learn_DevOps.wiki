@@ -28,4 +28,5 @@
 
 ## 고급 기능
 ### 브랜치(branch)
-- <img src="https://backlog.com/git-tutorial/kr/img/post/stepup/capture_stepup1_1_2.png" width="100%">
+- [backlog.com](https://backlog.com/git-tutorial/kr/img/post/stepup/capture_stepup1_1_2.png)
+![https://techblog.woowahan.com/2553/](https://techblog.woowahan.com/wp-content/uploads/img/2017-10-30/git-flow_overall_graph.png)
