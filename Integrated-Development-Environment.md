@@ -20,7 +20,8 @@ and-maven-in-vs-code)
 - Auto rename tag: 자동 태그명 수정
 - Auto Close Tag: 닫는태그 자동화
 - HTML CSS Support: 클래스, ID 속성 완성
-- [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) : 실시간 테스트
+- [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) : 실시간 HTML 테스트
+- Path Intellisence
 
 #### [JavaScript and Nodejs](https://code.visualstudio.com/docs/nodejs/extensions)
 #### sevlets
