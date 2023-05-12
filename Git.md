@@ -1,7 +1,7 @@
 ## 이용하는 이유
 - 소스코드 관리 도구 : 이진화일 형식 제외
 - 로컬/원격저장소를 이용한 개발 속도 증가와 브랜치를 통한 **효율적인 협업**
-- <img src="https://backlog.com/git-tutorial/kr/img/post/intro/capture_intro1_1_2.png" width="100%">
+<img src="https://backlog.com/git-tutorial/kr/img/post/intro/capture_intro1_1_2.png" width="100%">
 - refer site : https://backlog.com/git-tutorial/kr/intro/intro1_1.html
 - refer wiki : https://en.wikipedia.org/wiki/Git
 
