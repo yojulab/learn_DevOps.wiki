@@ -7,7 +7,7 @@
 - refer wiki : https://en.wikipedia.org/wiki/Git
 
 ### 동작 순서
-- ![How Does it Work?](https://www.codeproject.com/KB/applications/1165512/image1.png)
+![How Does it Work?](https://www.codeproject.com/KB/applications/1165512/image1.png)
 
 ## 사용 준비
 ### PC 
@@ -17,11 +17,10 @@
 ### Git Servers
 - 직접 설치(option)
 - Hosting 업체 사용
-- ![Best Git Hosting](https://chromaticblog.ghost.io/content/images/downloaded_images/Seamless-GitLab-and-Bitbucket-integration/1-YN9I_2hq6yXNmNJe1IJ4lw.png)
+![Best Git Hosting](https://chromaticblog.ghost.io/content/images/downloaded_images/Seamless-GitLab-and-Bitbucket-integration/1-YN9I_2hq6yXNmNJe1IJ4lw.png)
 
 #### Github 사용법
 - quickstart : https://docs.github.com/en/get-started/quickstart/hello-world
-- ![create repository](https://docs.github.com/assets/cb-106613/images/help/repository/hello-world-repo.png)
 
 ## Git 명령어(PC)
 - Refer : https://git-scm.com/docs
