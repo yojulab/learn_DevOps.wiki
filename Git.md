@@ -6,7 +6,6 @@
 - refer wiki : https://en.wikipedia.org/wiki/Git
 
 ### 동작 순서
-- [Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c76cdfff-7db2-49b7-8732-ac4d06356b7c/Untitled.png)
 - ![How Does it Work?](https://www.codeproject.com/KB/applications/1165512/image1.png)
 
 ## 사용 준비
