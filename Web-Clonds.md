@@ -54,6 +54,14 @@ mysql> FLUSH PRIVILEGES;
 mysql> exit;
 $ mysql -u root -p        
 Enter password :          # 다른 점은 패스워드 입력 해야 접속 가능.
+
+### 원격 접속자 생성과 설정
+```
+$ mysql -u root -p
+Enter password :
+mysql> CREATE USER 'yojulab'@'%' IDENTIFIED BY '!yojulab*';
+mysql> GRANT ALL PRIVILEGES ON *.* TO 'yojulab'@'%' WITH GRANT OPTION;
+mysql> FLUSH PRIVILEGES;
 ```
 #### 한글 환경 설정
 - upload [.my.cnf](https://github.com/yojulab/learn_tools/blob/main/Databases/Mysqls/.my.cnf) in goormIDE folder(ex. /workspace/dumps)
