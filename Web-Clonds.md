@@ -54,6 +54,7 @@ mysql> FLUSH PRIVILEGES;
 mysql> exit;
 $ mysql -u root -p        
 Enter password :          # 다른 점은 패스워드 입력 해야 접속 가능.
+```
 
 ### 원격 접속자 생성과 설정
 ```
