@@ -57,7 +57,7 @@ $ ./gradlew bootRun
 - [Maven version 에러 해결](https://shanepark.tistory.com/389)
 
 ### use MySQL 5.7
-- refer : [MySQL workbench](https://help.goorm.io/ko/goormide/18.faq/language-and-environment/mysql-workbench), [MySQL workbench](https://velog.io/@yewon0804/%EA%B5%AC%EB%A6%84-IDE%EC%97%90%EC%84%9C-MySQL-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
+- refer : [offical](https://help.goorm.io/ko/goormide/18.faq/language-and-environment/mysql-workbench), [blog](https://velog.io/@yewon0804/%EA%B5%AC%EB%A6%84-IDE%EC%97%90%EC%84%9C-MySQL-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
 
 #### 접근 권한 및 PW 설정
 ```
@@ -94,21 +94,30 @@ lower_case_table_names=1
 $ service mysql restart
 ```
 #### 한글 포함된 Tables 생성 및 확인
-- New Terminal 접속
 - upload [ddl.sql](https://github.com/yojulab/learn_tools/blob/main/Databases/ddl.sql), [dml.sql](https://github.com/yojulab/learn_tools/blob/main/Databases/dml.sql) in goormIDE folder(ex. /workspace/dumps)
 ```
+$ vi /etc/mysql/mysql.cnf
+[client]
+default-character-set=utf8
+
+[mysqld]
+collation-server = utf8_unicode_ci
+character-set-server = utf8
+skip-character-set-client-handshake
+lower_case_table_names=1
+
+[mysql]
+default-character-set=utf8
+
+[mysqldump]
+default-character-set=utf8
+$ mysql -u yojulab -p < ./DDL.sql
+...
+$ mysql -u yojulab -p < ./DML.sql
 $ service mysql restart
-/workspace/dumps$ pwd
-/workspace/dumps
-/workspace/dumps$ ls -al
-.my.cnf   ddl.sql    dml.sql  
-/workspace/dumps$ mysql -u root -p < ./ddl.sql
-password : 
-/workspace/dumps$ mysql -u root -p < ./dml.sql
-password : 
 $ mysql -u root -p
 Enter password :
-mysql> select * from toys_JavaWithDB.QUESTIONS_LIST ;
+mysql> select * from db_yojulab.QUESTIONS_LIST ;
 ...
 | Q5     | 해당 매장을 다음에도 재방문 하실 의향이 있으십니까?       | 5 |
 ...
