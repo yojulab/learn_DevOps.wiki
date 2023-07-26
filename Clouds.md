@@ -38,7 +38,7 @@ $ cd ..
 $ wget https://services.gradle.org/distributions/gradle-8.1.1-bin.zip
 $ sudo unzip -d /opt/gradle ./gradle-8.1.1-bin.zip
 $ sudo vi /etc/profile.d/gradle.sh
-export GRADLE_HOME=/opt/gradle/gradle-6.4.1
+export GRADLE_HOME=/opt/gradle/gradle-8.1.1
 export PATH=${GRADLE_HOME}/bin:${PATH}
 $ source /etc/profile.d/gradle.sh
 $ gradle -v
