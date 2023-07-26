@@ -76,7 +76,7 @@ $ mysql -u root -p
 Enter password :          # 다른 점은 패스워드 입력 해야 접속 가능.
 ```
 
-### 원격 접속자 생성과 설정
+#### 원격 접속자 생성과 설정
 ```
 $ mysql -u root -p
 Enter password :
@@ -85,6 +85,7 @@ mysql> GRANT ALL PRIVILEGES ON *.* TO 'yojulab'@'%' WITH GRANT OPTION;
 mysql> FLUSH PRIVILEGES;
 ```
 #### 대소문자 구분 없게 설정 : lower_case_table_names을 1 
+```
 mysql> show variables like 'lower_case_table_names';
 mysql> exit;
 $ vi /etc/mysql/mysql.cnf
