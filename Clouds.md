@@ -84,17 +84,12 @@ mysql> CREATE USER 'yojulab'@'%' IDENTIFIED BY '!yojulab*';
 mysql> GRANT ALL PRIVILEGES ON *.* TO 'yojulab'@'%' WITH GRANT OPTION;
 mysql> FLUSH PRIVILEGES;
 ```
-#### 한글 환경 설정
-- upload [.my.cnf](https://github.com/yojulab/learn_tools/blob/main/Databases/Mysqls/.my.cnf) in goormIDE folder(ex. /workspace/dumps)
-```
-/workspace$ mkdir dumps
-/workspace/dumps$ pwd
-/workspace/dumps
-$ cp .my.cnf ~/.my.cnf
-$ cd ~
-$ ls -al
-...
-.my.cnf
+#### 대소문자 구분 없게 설정 : lower_case_table_names을 1 
+mysql> show variables like 'lower_case_table_names';
+mysql> exit;
+$ vi /etc/mysql/mysql.cnf
+[mysqld]
+lower_case_table_names=1
 $ service mysql restart
 ```
 #### 한글 포함된 Tables 생성 및 확인
