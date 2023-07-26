@@ -5,13 +5,17 @@
 - https://www.netlify.com/
 ## goormIDE
 - https://ide.goorm.io/
-### Apply spring-boot on html Container
+### Apply spring-boot on html/CSS Container : [offical](https://spring.io/guides/gs/spring-boot/)
+#### install java 17
 ```
 $ sudo apt-get update
 $ sudo apt install -y ca-certificates-java
 $ sudo apt-get install -y openjdk-17-jdk
 $ java -version
 openjdk version "17.0.5" ...
+```
+#### install As Maven
+```
 $ cd ..
 $ bash
 wget https://dlcdn.apache.org/maven/maven-3/3.8.7/binaries/apache-maven-3.8.7-bin.tar.gz
@@ -27,8 +31,23 @@ export PATH=/opt/maven/bin:$PATH
 $ . ~/.bashrc 
 $ cd ./toy_springboots
 $ mvn spring-boot:run      # 폴더 안에 pom.xml 있는지 확인 필요
-
-@ Setup Container
+```
+#### install As Gradle
+```
+$ cd ..
+$ wget https://services.gradle.org/distributions/gradle-8.1.1-bin.zip
+$ sudo unzip -d /opt/gradle ./gradle-8.1.1-bin.zip
+$ sudo vi /etc/profile.d/gradle.sh
+export GRADLE_HOME=/opt/gradle/gradle-6.4.1
+export PATH=${GRADLE_HOME}/bin:${PATH}
+$ source /etc/profile.d/gradle.sh
+$ gradle -v
+Welcome to Gradle 8.8.1!
+...
+$ ./gradlew bootRun
+```
+### Setup Container
+```
    - init script에서 service nginx starts 삭제
    - Change Container port 8080
 ```
@@ -37,7 +56,7 @@ $ mvn spring-boot:run      # 폴더 안에 pom.xml 있는지 확인 필요
 - [Maven version 에러 해결](https://shanepark.tistory.com/389)
 
 ### use MySQL 5.7
-- [refer with MySQL workbench](https://help.goorm.io/ko/goormide/18.faq/language-and-environment/mysql-workbench), [the other refer with MySQL workbench](https://velog.io/@yewon0804/%EA%B5%AC%EB%A6%84-IDE%EC%97%90%EC%84%9C-MySQL-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
+- refer : [MySQL workbench](https://help.goorm.io/ko/goormide/18.faq/language-and-environment/mysql-workbench), [MySQL workbench](https://velog.io/@yewon0804/%EA%B5%AC%EB%A6%84-IDE%EC%97%90%EC%84%9C-MySQL-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
 
 #### 접근 권한 및 PW 설정
 ```
