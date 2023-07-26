@@ -29,7 +29,7 @@ $ vi ~/.bashrc       # add PATH
 export PATH=/opt/maven/bin:$PATH
 :wq!
 $ . ~/.bashrc 
-$ cd ./toy_springboots
+$ cd ./project_springboots
 $ mvn spring-boot:run      # 폴더 안에 pom.xml 있는지 확인 필요
 ```
 #### install As Gradle
@@ -44,6 +44,7 @@ $ source /etc/profile.d/gradle.sh
 $ gradle -v
 Welcome to Gradle 8.8.1!
 ...
+$ cd ./project_springboots
 $ ./gradlew bootRun
 ```
 ### Setup Container
