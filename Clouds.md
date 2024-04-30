@@ -12,7 +12,7 @@
 @ new project with ['test_myproject']
 @ Compute Engine > VM instance with ['team-spring-mysql-fastapi-mongo'] (basic) > Disk size : 50G, Choose all with Firewall
 ```
-### start server in GCP
+### setup in GCP
 ```
 @ connect SSH with 'team-spring-mysql-fastapi-mongo'
 ~$ sudo apt install -y unzip docker-compose nginx 
@@ -53,6 +53,40 @@ remote.server.url=http://[34.64.96.146]:8000/images/
 outside_docker:~$ wget http://localhost:8080
 ```
 
+### start server with nginx in GCP
+```
+~$ sudo nano /etc/nginx/sites-available/default
+...
+server {
+    listen 80;
+    server_name your_domain.com;
+
+    location / {
+        proxy_pass http://localhost:8080;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+}
+
+server {
+    listen 8001;
+    server_name your_domain.com;
+
+    location / {
+        proxy_pass http://localhost:8000;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+}
+...
+~$ sudo systemctl restart nginx
+```
 ## GoormIDE
 - https://ide.goorm.io/
 ### Apply spring-boot on html/CSS Container : [offical](https://spring.io/guides/gs/spring-boot/)
