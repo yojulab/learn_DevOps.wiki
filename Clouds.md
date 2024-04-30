@@ -1,21 +1,38 @@
 ## AWS
 - [[2023, FULL] AWS EC2 & ELB(ALB) & WAF 설치부터 테스트, 제거까지](https://youtu.be/aQroxnGXyTs)
-- [EC2 생성하기](https://velog.io/@hanif/AWS-EC2-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0)
+- [EC2 생성하기](https://velog.io/@hanif/AWS-EC2-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0) 
+
 ## netlify
 - https://www.netlify.com/
 
 ## Google Cloud Platform(GCP)
 - https://cloud.google.com/
-
+### create vm instance in GCP
+```
+@ new project with ['test_myproject']
+@ Compute Engine > VM instance with ['team-spring-mysql-fastapi-mongo'] (basic) > Disk size : 50G, Choose all with Firewall
+```
 ### start server in GCP
 ```
+@ connect SSH with 'team-spring-mysql-fastapi-mongo'
+~$ sudo apt install -y unzip docker-compose 
+
+~$ lscpu
+~$ df -h
+~$ sudo docker system prune
+
+@ https://cocolabhub.com/teams/list > click button 'shell' to want it on list
+~$ wget -O docker_files.zip http://cocolabhub.com/comodules/r/download/6625d9c534fee91cdca43c0
+~$ unzip docker_files.zip -d docker_folder && cd ./docker_folder
+~/docker_folder$ sudo docker-compose build --no-cache
+~/docker_folder$ sudo docker-compose --project-name teams_java_jupyterlab_mysql up -d
+
 ~$ sudo docker ps
-~$ sudo docker exec -it project_cocolang_fastapi_1 bash
+~$ sudo docker exec -it [project_cocolang_fastapi_1] bash
+
 ```
 ### kill and start server in docker
 ```
-~$ lscpu
-~$ df -h
 ~$ ps aux | grep uvicorn 
 ~$  kill <PID>
 ~# apt-get update && apt install -y nano
