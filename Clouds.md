@@ -28,18 +28,17 @@
 ~/docker_folder$ sudo docker-compose --project-name teams_java_jupyterlab_mysql up -d
 
 ~$ sudo docker ps
-~$ sudo docker exec -it [project_cocolang_fastapi_1] bash
-
+~$ sudo docker exec -it [teams_java_jupyterlab_mysql_springboot_3.1.1_fastapi_1] bash
 ```
 ### kill and start server in docker
 ```
 ~$ ps aux | grep uvicorn 
-~$  kill <PID>
+~$ kill <PID>
 ~# apt-get update && apt install -y nano
-~# cd /apps/team_fastapi/app && nano .env
-/apps/team_fastapi# git pull
-/apps/team_fastapi# nohup uvicorn app.main:app --reload --host 0.0.0.0 --port 8000 --workers 2 & 
-?/apps/team_fastapi# nohup gunicorn -k uvicorn.workers.UvicornWorker --bind 0.0.0.0:8000 app.main:app &
+~# cd /apps/fastapis/app && nano .env
+/apps/fastapis# cd ../ && git pull
+/apps/fastapis# nohup uvicorn app.main:app --reload --host 0.0.0.0 --port 8000 --workers 2 & 
+@http://34.64.96.146:8000/
 ```
 
 ## GoormIDE
