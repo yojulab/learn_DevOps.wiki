@@ -15,7 +15,7 @@
 ### start server in GCP
 ```
 @ connect SSH with 'team-spring-mysql-fastapi-mongo'
-~$ sudo apt install -y unzip docker-compose 
+~$ sudo apt install -y unzip docker-compose nginx 
 
 ~$ lscpu
 ~$ df -h
@@ -30,15 +30,27 @@
 ~$ sudo docker ps
 ~$ sudo docker exec -it [teams_java_jupyterlab_mysql_springboot_3.1.1_fastapi_1] bash
 ```
-### kill and start server in docker
+### kill and start fastapi server in docker
 ```
-~$ ps aux | grep uvicorn 
-~$ kill <PID>
+~# ps aux | grep uvicorn 
+~# kill <PID>
 ~# apt-get update && apt install -y nano
 ~# cd /apps/fastapis/app && nano .env
 /apps/fastapis# cd ../ && git pull
 /apps/fastapis# nohup uvicorn app.main:app --reload --host 0.0.0.0 --port 8000 --workers 2 & 
-@http://34.64.96.146:8000/
+outside_docker:~$ wget http://localhost:8000
+```
+### kill and start springboots server in docker
+```
+~# ps aux | grep 
+~# kill <PID>
+~# cd /apps/springboots && nano ./src/main/resources/application.properties
+...
+spring.datasource.url=jdbc:mysql://[team_fastapi_spring-db_mysql_8-1]:3306/cocolang
+...
+remote.server.url=http://[34.64.96.146]:8000/images/
+/apps/springboots# nohup source ./gradlew bootRun & 
+outside_docker:~$ wget http://localhost:8080
 ```
 
 ## GoormIDE
