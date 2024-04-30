@@ -6,16 +6,23 @@
 
 ## Google Cloud Platform(GCP)
 - https://cloud.google.com/
+
+### start server in GCP
+```
+~$ sudo docker ps
+~$ sudo docker exec -it project_cocolang_fastapi_1 bash
+```
 ### kill and start server in docker
 ```
 ~$ lscpu
 ~$ df -h
 ~$ ps aux | grep uvicorn 
 ~$  kill <PID>
-/apps/fastapis$ nohup uvicorn app.main:app --reload --host 0.0.0.0 --port 8000 --workers 2 & 
-```
-### start server in GCP
-```
+~# apt-get update && apt install -y nano
+~# cd /apps/team_fastapi/app && nano .env
+/apps/team_fastapi# git pull
+/apps/team_fastapi# nohup uvicorn app.main:app --reload --host 0.0.0.0 --port 8000 --workers 2 & 
+?/apps/team_fastapi# nohup gunicorn -k uvicorn.workers.UvicornWorker --bind 0.0.0.0:8000 app.main:app &
 ```
 
 ## GoormIDE
