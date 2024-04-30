@@ -3,7 +3,22 @@
 - [EC2 생성하기](https://velog.io/@hanif/AWS-EC2-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0)
 ## netlify
 - https://www.netlify.com/
-## goormIDE
+
+## Google Cloud Platform(GCP)
+- https://cloud.google.com/
+### kill and start server in docker
+```
+~$ lscpu
+~$ df -h
+~$ ps aux | grep uvicorn 
+~$  kill <PID>
+/apps/fastapis$ nohup uvicorn app.main:app --reload --host 0.0.0.0 --port 8000 --workers 2 & 
+```
+### start server in GCP
+```
+```
+
+## GoormIDE
 - https://ide.goorm.io/
 ### Apply spring-boot on html/CSS Container : [offical](https://spring.io/guides/gs/spring-boot/)
 #### install java 17
