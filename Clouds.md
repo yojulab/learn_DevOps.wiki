@@ -54,13 +54,19 @@ outside_docker:~$ wget http://localhost:8080
 ```
 
 ### setup https certification and start nginx in GCP
+- [default_nginx_config](https://github.com/yojulab/learn_tools/blob/main/files/default_nginx_config_springboot_fastapi)
 ```
 ~$ sudo certbot --nginx -d cocolabhub.store -d www.cocolabhub.store
 ~$ sudo rm /etc/nginx/sites-available/default
 ~$ sudo nano /etc/nginx/sites-available/default
-... 
+  ... 
+~$ sudo nginx -t
 ~$ sudo systemctl restart nginx
+
 @ https://cocolabhub.store/
+@ https://www.cocolabhub.store/
+@ http://www.cocolabhub.store:80/
+@ http://cocolabhub.store:80/
 ```
 ## AWS
 - [[2023, FULL] AWS EC2 & ELB(ALB) & WAF 설치부터 테스트, 제거까지](https://youtu.be/aQroxnGXyTs)
