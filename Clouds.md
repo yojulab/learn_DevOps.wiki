@@ -22,7 +22,7 @@
 ### setup in GCP
 ```
 @ connect SSH with 'team-spring-mysql-fastapi-mongo'
-~$ sudo apt install -y unzip docker-compose nginx 
+~$ sudo apt-get update && sudo apt install -y unzip docker-compose nginx certbot python3-certbot-nginx
 
 ~$ lscpu
 ~$ df -h
@@ -62,6 +62,7 @@ outside_docker:~$ wget http://localhost:8080
 
 ### start server with nginx in GCP
 ```
+~$ sudo certbot --nginx -d cocolabhub.store -d www.cocolabhub.store
 ~$ sudo nano /etc/nginx/sites-available/default
 ...
 ~$ sudo systemctl restart nginx
