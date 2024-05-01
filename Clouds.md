@@ -42,17 +42,21 @@ outside_docker:~$ wget http://localhost:8000
 ```
 ### kill and start springboots server in docker
 ```
-~# ps aux | grep 
+~# ps aux | grep gradlew 
 ~# kill <PID>
 ~# cd /apps/springboots && nano ./src/main/resources/application.properties
 ...
 spring.datasource.url=jdbc:mysql://[team_fastapi_spring-db_mysql_8-1]:3306/cocolang
 ...
 remote.server.url=http://[34.64.96.146]:8000/images/
-/apps/springboots# nohup source ./gradlew bootRun & 
+/apps/springboots# chmod +x ./gradlew && nohup ./gradlew bootRun & 
 outside_docker:~$ wget http://localhost:8080
 ```
 
+### DNS management
+```
+@https://dns.gabia.com/
+```
 ### start server with nginx in GCP
 ```
 ~$ sudo nano /etc/nginx/sites-available/default
