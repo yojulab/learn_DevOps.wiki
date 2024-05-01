@@ -30,7 +30,7 @@
 ~$ sudo docker ps
 ~$ sudo docker exec -it [teams_java_jupyterlab_mysql_springboot_3.1.1_fastapi_1] bash
 ```
-### kill and start fastapi server in docker
+### start fastapi server in docker
 ```
 ~# ps aux | grep uvicorn 
 ~# kill <PID>
@@ -40,7 +40,7 @@
 /apps/fastapis# nohup uvicorn app.main:app --reload --host 0.0.0.0 --port 8000 --workers 2 & 
 outside_docker:~$ wget http://localhost:8000
 ```
-### kill and start springboots server in docker
+### start springboots server in docker
 ```
 ~# ps aux | grep gradlew 
 ~# kill <PID>
