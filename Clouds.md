@@ -53,44 +53,19 @@ remote.server.url=http://[34.64.96.146]:8000/images/
 outside_docker:~$ wget http://localhost:8080
 ```
 
-### DNS management
-```
-@https://dns.gabia.com/
-```
 ### start server with nginx in GCP
 ```
 ~$ sudo nano /etc/nginx/sites-available/default
 ...
-server {
-    listen 80;
-    server_name your_domain.com;
-
-    location / {
-        proxy_pass http://localhost:8080;
-        proxy_http_version 1.1;
-        proxy_set_header Upgrade $http_upgrade;
-        proxy_set_header Connection 'upgrade';
-        proxy_set_header Host $host;
-        proxy_cache_bypass $http_upgrade;
-    }
-}
-
-server {
-    listen 8001;
-    server_name your_domain.com;
-
-    location / {
-        proxy_pass http://localhost:8000;
-        proxy_http_version 1.1;
-        proxy_set_header Upgrade $http_upgrade;
-        proxy_set_header Connection 'upgrade';
-        proxy_set_header Host $host;
-        proxy_cache_bypass $http_upgrade;
-    }
-}
-...
 ~$ sudo systemctl restart nginx
 ```
+
+### DNS management (if login)
+```
+@https://dns.gabia.com/ > get Domain 
+> DNS Managerment : Host - @ and www
+```
+
 ## GoormIDE
 - https://ide.goorm.io/
 ### Apply spring-boot on html/CSS Container : [offical](https://spring.io/guides/gs/spring-boot/)
