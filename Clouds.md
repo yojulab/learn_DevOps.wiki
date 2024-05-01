@@ -38,6 +38,8 @@
 ~# cd /apps/fastapis/app && nano .env
 /apps/fastapis# cd ../ && git pull
 /apps/fastapis# nohup uvicorn app.main:app --reload --host 0.0.0.0 --port 8000 --workers 2 & 
+/apps/fastapis# exit
+
 outside_docker:~$ wget http://localhost:8000
 ```
 ### start springboots server in docker
@@ -50,6 +52,8 @@ spring.datasource.url=jdbc:mysql://[team_fastapi_spring-db_mysql_8-1]:3306/cocol
 ...
 remote.server.url=http://[34.64.96.146]:8000/images/
 /apps/springboots# chmod +x ./gradlew && nohup ./gradlew bootRun & 
+/apps/springboots# exit
+
 outside_docker:~$ wget http://localhost:8080
 ```
 
