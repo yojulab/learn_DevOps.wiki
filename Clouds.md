@@ -54,9 +54,9 @@ outside_docker:~$ wget http://localhost:8080
 ```
 
 ### setup https certification and start nginx in GCP
-- [default_nginx_config](https://github.com/yojulab/learn_tools/blob/main/files/default_nginx_config_springboot_fastapi)
+- refer : [default_nginx_config](https://github.com/yojulab/learn_tools/blob/main/files/default_nginx_config_springboot_fastapi)
 ```
-~$ sudo certbot --nginx -d cocolabhub.store -d www.cocolabhub.store
+~$ sudo certbot --nginx -d [cocolabhub.store] -d www.[cocolabhub.store]
 ~$ sudo rm /etc/nginx/sites-available/default
 ~$ sudo nano /etc/nginx/sites-available/default
   ... 
@@ -167,22 +167,10 @@ $ service mysql restart
 ```
 #### 한글 포함된 Tables 생성 및 확인
 - upload [ddl.sql](https://github.com/yojulab/learn_tools/blob/main/Databases/ddl.sql), [dml.sql](https://github.com/yojulab/learn_tools/blob/main/Databases/dml.sql) in goormIDE folder(ex. /workspace/dumps)
+- refer [mysql.cnf](https://github.com/yojulab/learn_tools/blob/main/Databases/mysql/.my.cnf) 
 ```
 $ vi /etc/mysql/mysql.cnf
-[client]
-default-character-set=utf8
-
-[mysqld]
-collation-server = utf8_unicode_ci
-character-set-server = utf8
-skip-character-set-client-handshake
-lower_case_table_names=1
-
-[mysql]
-default-character-set=utf8
-
-[mysqldump]
-default-character-set=utf8
+   ...
 $ mysql -u yojulab -p < ./DDL.sql
 ...
 $ mysql -u yojulab -p < ./DML.sql
