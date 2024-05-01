@@ -60,7 +60,7 @@ remote.server.url=http://[34.64.96.146]:8000/images/
 outside_docker:~$ wget http://localhost:8080
 ```
 
-### start server with nginx in GCP
+### setup https certification and start nginx in GCP
 ```
 ~$ sudo certbot --nginx -d cocolabhub.store -d www.cocolabhub.store
 ~$ sudo rm /etc/nginx/sites-available/default
