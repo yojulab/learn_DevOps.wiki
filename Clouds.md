@@ -13,7 +13,7 @@
 @ Compute Engine > VM instance with ['team-spring-mysql-fastapi-mongo'] (basic) > Disk size : 50G, Choose all with Firewall
 ```
 
-### DNS management (if login)
+### DNS management (need login)
 ```
 @https://dns.gabia.com/ > get Domain 
 > DNS Managerment : Host - @ and www
