@@ -12,6 +12,13 @@
 @ new project with ['test_myproject']
 @ Compute Engine > VM instance with ['team-spring-mysql-fastapi-mongo'] (basic) > Disk size : 50G, Choose all with Firewall
 ```
+
+### DNS management (if login)
+```
+@https://dns.gabia.com/ > get Domain 
+> DNS Managerment : Host - @ and www
+```
+
 ### setup in GCP
 ```
 @ connect SSH with 'team-spring-mysql-fastapi-mongo'
@@ -58,12 +65,6 @@ outside_docker:~$ wget http://localhost:8080
 ~$ sudo nano /etc/nginx/sites-available/default
 ...
 ~$ sudo systemctl restart nginx
-```
-
-### DNS management (if login)
-```
-@https://dns.gabia.com/ > get Domain 
-> DNS Managerment : Host - @ and www
 ```
 
 ## GoormIDE
