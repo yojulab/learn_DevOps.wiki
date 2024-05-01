@@ -63,9 +63,11 @@ outside_docker:~$ wget http://localhost:8080
 ### start server with nginx in GCP
 ```
 ~$ sudo certbot --nginx -d cocolabhub.store -d www.cocolabhub.store
+~$ sudo rm /etc/nginx/sites-available/default
 ~$ sudo nano /etc/nginx/sites-available/default
-...
+... 
 ~$ sudo systemctl restart nginx
+@ https://cocolabhub.store/
 ```
 
 ## GoormIDE
