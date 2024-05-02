@@ -22,7 +22,7 @@
 ~$ sudo docker system prune
 
 @ https://cocolabhub.com/teams/list > click button 'shell' to want it on list
-~$ wget -O docker_files.zip http://cocolabhub.com/comodules/r/download/6625d9c534fee91cdca43c0
+~$ wget -O docker_files.zip http://cocolabhub.com/comodules/r/download/[6625d9c534fee91cdca43c0]
 ~$ unzip docker_files.zip -d docker_folder && cd ./docker_folder
 ~/docker_folder$ sudo docker-compose build --no-cache
 ~/docker_folder$ sudo docker-compose --project-name teams_java_jupyterlab_mysql up -d
