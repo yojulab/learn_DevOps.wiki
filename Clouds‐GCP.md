@@ -2,7 +2,7 @@
 - https://cloud.google.com/
 ### create vm instance in GCP
 ```
-@ new project with ['test_myproject']
+@ new project with ['test-myproject']
 @ Compute Engine > VM instance with ['team-spring-mysql-fastapi-mongo'] (basic) > Disk size : 50G, Choose all with Firewall
 ```
 
