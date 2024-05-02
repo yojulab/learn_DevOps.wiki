@@ -1,24 +1,27 @@
 ## Google Cloud Platform(GCP)
 - https://cloud.google.com/
-### create vm instance in GCP
+### create vm instance and than connect SSH in GCP
 ```
 @ new project with ['test-myproject']
 @ Compute Engine > VM instance with ['team-spring-mysql-fastapi-mongo'] (basic) > Disk size : 50G, Choose all with Firewall
-```
-
-### DNS management (need login)
-```
-@https://dns.gabia.com/ > get Domain 
-> DNS Managerment ['cocolabhub.store']: Host - @ and www
-```
-
-### setup in GCP
-```
-@ connect SSH with 'team-spring-mysql-fastapi-mongo'
+@ click 'SSH' with 'team-spring-mysql-fastapi-mongo'
 ~$ sudo apt-get update && sudo apt install -y unzip docker-compose nginx certbot python3-certbot-nginx
 
 ~$ lscpu
 ~$ df -h
+~$ sudo systemctl status nginx
+```
+
+### DNS management (need login) with extenal IP on vm instance GCP
+```
+@https://dns.gabia.com/ > get Domain 
+> DNS Managerment ['cocolabhub.store']: Host - setup extenal IP with '@' and 'www' 
+
+@ http://[34.132.22.233]:80/
+```
+
+### install Docker with containers in GCP
+```
 ~$ sudo docker system prune
 
 @ https://cocolabhub.com/teams/list > click button 'shell' to want it on list
@@ -33,7 +36,7 @@
 ### start fastapi server in docker
 ```
 ~# ps aux | grep uvicorn 
-~# kill <PID>
+~# kill [PID]
 ~# apt-get update && apt install -y nano
 ~# cd /apps/fastapis/app && nano .env
 /apps/fastapis# cd ../ && git pull
@@ -45,7 +48,7 @@ outside_docker:~$ wget http://localhost:8000
 ### start springboots server in docker
 ```
 ~# ps aux | grep gradlew 
-~# kill <PID>
+~# kill [PID]
 ~# cd /apps/springboots && nano ./src/main/resources/application.properties
 ...
 spring.datasource.url=jdbc:mysql://[team_fastapi_spring-db_mysql_8-1]:3306/cocolang
