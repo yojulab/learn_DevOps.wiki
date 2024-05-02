@@ -36,7 +36,7 @@
 ### start fastapi server in docker
 ```
 ~# ps aux | grep uvicorn 
-~# kill [PID]
+~# kill -9 [PID]
 ~# apt-get update && apt install -y nano
 ~# cd /apps/fastapis/app && nano .env
 /apps/fastapis# cd ../ && git pull
@@ -48,7 +48,7 @@ outside_docker:~$ wget http://localhost:8000
 ### start springboots server in docker
 ```
 ~# ps aux | grep gradlew 
-~# kill [PID]
+~# kill -9 [PID]
 ~# cd /apps/springboots && nano ./src/main/resources/application.properties
   ...
 spring.datasource.url=jdbc:mysql://[team_fastapi_spring-db_mysql_8-1]:3306/cocolang
