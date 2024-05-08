@@ -69,7 +69,7 @@ outside_docker:~$ wget http://localhost:8080
 ~$ sudo certbot --nginx -d [cocolabhub.store] -d www.[cocolabhub.store]
 ~$ sudo rm /etc/nginx/sites-available/default
 ~$ sudo nano /etc/nginx/sites-available/default
-  ... 
+    ...  # copy above refer source and then paste
 ~$ sudo nginx -t
 ~$ sudo systemctl restart nginx
 
