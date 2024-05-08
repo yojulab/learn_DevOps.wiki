@@ -1,5 +1,6 @@
 ## Google Cloud Platform(GCP)
 - https://cloud.google.com/
+- Used Symbol : @-browser, ~$-VM, ~#-docker in VM
 ### create vm instance and than connect SSH in GCP
 ```
 @ new project with ['test-myproject']
