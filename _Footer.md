@@ -1,0 +1,2 @@
+- [구글 클라우드 Generative AI Studio의 소개 및 챗봇 구성 데모ㅣ 실전! 구글 클라우드(GCP) 가이드 - Data & AI 편 12.](https://youtu.be/p3LYtKG67-s?si=5VvNuIksREBhCwMY)
+- [[Korea] 스마트 분석 (Smart Analytics)](https://youtube.com/playlist?list=PLWYw-NqNglu7BoR5MIAfTP2EAivHSwSca&si=-UKfoOhsSn8-WsJF)
