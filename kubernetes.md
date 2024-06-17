@@ -1,0 +1,6 @@
+- https://hub.docker.com/
+- https://docs.docker.com/storage/containerd/
+- https://www.cncf.io/projects/
+- https://kubernetes.io/
+- https://opencontainers.org/
+- https://k8smap.com/ (or https://medium.com/@stutimshra/getting-started-with-kubernetes-52fa1de80bbe)
