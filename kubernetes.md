@@ -4,3 +4,4 @@
 - https://kubernetes.io/
 - https://opencontainers.org/
 - https://k8smap.com/ (or https://medium.com/@stutimshra/getting-started-with-kubernetes-52fa1de80bbe)
+- [cloud native trail map](https://www.cncf.io/blog/2018/03/08/introducing-the-cloud-native-landscape-2-0-interactive-edition/)
