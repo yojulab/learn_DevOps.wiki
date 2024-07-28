@@ -74,10 +74,10 @@ outside_docker:~$ wget http://localhost:8080
 ~$ sudo nginx -t
 ~$ sudo systemctl restart nginx
 
-@ https://cocolabhub.store/
-@ https://www.cocolabhub.store/
-@ http://www.cocolabhub.store:80/
-@ http://cocolabhub.store:80/
+@ https://cocolabhub.store/ -> springboot
+@ https://www.cocolabhub.store/ -> springboot
+@ http://www.cocolabhub.store:80/ -> fastapi
+@ http://cocolabhub.store:80/ -> fastapi
 ```
 
 ### setup with google oauth and start nginx in GCP
