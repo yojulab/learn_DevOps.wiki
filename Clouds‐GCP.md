@@ -6,7 +6,7 @@
 @ new project with ['test-myproject']
 @ Compute Engine > VM instance with ['team-spring-mysql-fastapi-mongo'] (basic) > Disk size : 50G, Choose all with Firewall
 @ click 'SSH' with 'team-spring-mysql-fastapi-mongo'
-~$ sudo apt-get update && sudo apt install -y unzip docker-compose nginx certbot python3-certbot-nginx
+~$ sudo apt-get update && sudo apt install -y unzip docker-compose nginx certbot python3-certbot-nginx dnsutils
 
 ~$ lscpu
 ~$ df -h
@@ -19,6 +19,7 @@
 > DNS Managerment ['cocolabhub.store']: Host - setup extenal IP with '@' and 'www' 
 
 @ http://[34.132.22.233]:80/
+~$ nslookup [cocolabhub.store]
 ```
 
 ### install Docker with containers in GCP
