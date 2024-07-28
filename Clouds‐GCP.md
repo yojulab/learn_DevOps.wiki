@@ -80,7 +80,7 @@ outside_docker:~$ wget http://localhost:8080
 @ http://cocolabhub.store:80/ -> fastapi
 ```
 
-### setup with google oauth and start nginx in GCP
+### [Option]setup with google oauth and start nginx in GCP
 ```
 ~$ sudo nano /etc/nginx/nginx.conf
    ... 
